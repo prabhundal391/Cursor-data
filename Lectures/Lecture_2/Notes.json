@@ -1,0 +1,14 @@
+{
+    "name": "Prabhjot Kaur",
+    "age": 26,
+    "email": "prabhundal391@gmail.com",
+    "location": "Canada",
+    "husband": {
+      "name": "Arpandeep Singh",
+      "education": {
+        "degree": "MBA",
+        "specialization": "Global Business Management",
+        "university": "International Business University Toronto"
+      }
+    }
+  }

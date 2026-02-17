@@ -1,0 +1,71 @@
+{
+  "assignment": "Personal Details JSON - Lecture 5",
+  "description": "JSON file with personal details for self and two other people",
+  "people": [
+    {
+      "id": 1,
+      "name": "Prabhjot Kaur",
+      "age": 26,
+      "email": "prabhundal391@gmail.com",
+      "occupation": "Student",
+      "nationality": "Canadian",
+      "address": {
+        "country": "Canada",
+        "province": "Ontario"
+      },
+      "education": {
+        "degree": "MBA",
+        "specialization": "Global Business Management",
+        "university": "International Business University Toronto"
+      },
+      "family": {
+        "husband": {
+          "name": "Arpandeep Singh"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Simranpreet Kaur",
+      "age": 29,
+      "email": "simran.kaur@example.com",
+      "occupation": "ECE",
+      "nationality": "Canadian",
+      "address": {
+        "country": "Canada",
+        "province": "Ontario"
+      },
+      "education": {
+        "degree": "ECE diploma",
+        "university": "Sheridan College"
+      },
+      "family": {
+        "spouse": "Sukhpreet Singh",
+        "children": 0
+      }
+    },
+    {
+      "id": 3,
+      "name": "Antarjot Kaur",
+      "age": 30,
+      "email": "antarjot.kaur@example.com",
+      "occupation": "Student",
+      "nationality": "Indian",
+      "address": {
+        "country": "Canada",
+        "province": "Ontario"
+      },
+      "education": {
+        "degree": "Master of Business Administration",
+        "specialization": "Finance",
+        "university": "IBU"
+        
+      },
+      "family": {
+        "spouse": "Not married",
+        "children": 0
+      }
+    }
+  ]
+  
+}
